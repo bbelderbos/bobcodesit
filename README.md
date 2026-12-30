@@ -8,6 +8,8 @@ Coding tips (mainly Python) I share on social media 💪🐍
 
 To update this index, I run [index.py](index.py) with pre-commit (see [this video](https://www.youtube.com/watch?v=ganaf5PIMVo) how this works).
 
+I built a separate MCP server to search these notes from Claude Code and Slack. [Here’s how it works](https://belderbos.dev/blog/build-mcp-server-python-tips-slack/).
+
 ## What about those code images I post?
 
 They are beautiful, no? All thanks to [Carbon](https://carbon.now.sh). I made a [command line script](https://github.com/PyBites-Open-Source/pybites-carbon) to make this even easier 😄
